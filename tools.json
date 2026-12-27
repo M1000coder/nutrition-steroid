@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Resting calories (Mifflin)",
+  "unit": "kcal/day",
+  "fields": [
+   {
+    "label": "Weight (kg)",
+    "default": 72.0
+   },
+   {
+    "label": "Height (cm)",
+    "default": 175.0
+   },
+   {
+    "label": "Age (years)",
+    "default": 34.0
+   },
+   {
+    "label": "Sex offset (+5 men / -161 women)",
+    "default": 5.0
+   }
+  ],
+  "expr": "10*a+6.25*b-5*c+d"
+ },
+ {
+  "name": "Daily calories with activity",
+  "unit": "kcal/day",
+  "fields": [
+   {
+    "label": "Resting calories",
+    "default": 1669.0
+   },
+   {
+    "label": "Activity factor (1.2-1.9)",
+    "default": 1.55
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Body mass index",
+  "unit": "kg/m\u00b2",
+  "fields": [
+   {
+    "label": "Weight (kg)",
+    "default": 72.0
+   },
+   {
+    "label": "Height (m)",
+    "default": 1.75
+   }
+  ],
+  "expr": "a/(b*b)"
+ },
+ {
+  "name": "Protein target",
+  "unit": "g/day",
+  "fields": [
+   {
+    "label": "Weight (kg)",
+    "default": 72.0
+   },
+   {
+    "label": "Protein (g/kg)",
+    "default": 1.6
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Water guide",
+  "unit": "litres/day",
+  "fields": [
+   {
+    "label": "Weight (kg)",
+    "default": 72.0
+   },
+   {
+    "label": "Water (ml/kg)",
+    "default": 35.0
+   }
+  ],
+  "expr": "a*b/1000"
+ },
+ {
+  "name": "Macro calories from grams",
+  "unit": "kcal",
+  "fields": [
+   {
+    "label": "Protein (g)",
+    "default": 115.0
+   },
+   {
+    "label": "Carbs (g)",
+    "default": 300.0
+   },
+   {
+    "label": "Fat (g)",
+    "default": 80.0
+   }
+  ],
+  "expr": "4*a+4*b+9*c"
+ },
+ {
+  "name": "Fibre target",
+  "unit": "g/day",
+  "fields": [
+   {
+    "label": "Daily calories",
+    "default": 2587.0
+   },
+   {
+    "label": "Fibre (g per 1000 kcal)",
+    "default": 14.0
+   }
+  ],
+  "expr": "a/1000*b"
+ },
+ {
+  "name": "Sugar in teaspoons",
+  "unit": "tsp",
+  "fields": [
+   {
+    "label": "Sugar (g)",
+    "default": 36.0
+   },
+   {
+    "label": "Grams per teaspoon",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Meal cost per person",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Ingredients total (\u20ac)",
+    "default": 14.5
+   },
+   {
+    "label": "Portions",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Grocery budget per month",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Weekly shop (\u20ac)",
+    "default": 95.0
+   },
+   {
+    "label": "Weeks per month",
+    "default": 4.33
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Weeks to weight goal",
+  "unit": "weeks",
+  "fields": [
+   {
+    "label": "Weight to change (kg)",
+    "default": 4.0
+   },
+   {
+    "label": "Daily calorie gap (kcal)",
+    "default": 400.0
+   },
+   {
+    "label": "Kcal per kg guide",
+    "default": 7700.0
+   }
+  ],
+  "expr": "a*c/(b*7)"
+ },
+ {
+  "name": "Protein per meal",
+  "unit": "g/meal",
+  "fields": [
+   {
+    "label": "Daily protein (g)",
+    "default": 115.0
+   },
+   {
+    "label": "Meals per day",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ }
+]
